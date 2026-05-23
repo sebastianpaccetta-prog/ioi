@@ -1,0 +1,19 @@
+# Python junk
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Output files
+data/outputs/*.xlsx
+data/outputs/*.json
+data/transcript_count.json
+
+# OS/editor files
+.DS_Store
+.vscode/

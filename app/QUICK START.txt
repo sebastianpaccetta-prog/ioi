@@ -1,0 +1,47 @@
+IOI CALCULATOR - QUICK START (Windows)
+=======================================
+
+1. Unzip "IOI calculator.zip" (if received as a zip).
+2. Open the "IOI calculator" folder.
+3. Double-click  >  "Start IOI Calculator.bat"
+4. Two console windows open (backend + frontend). Your browser opens
+   automatically at http://localhost:3000
+
+If Windows SmartScreen warns "Windows protected your PC":
+  - Click "More info" -> "Run anyway"  (only the first time).
+
+The first launch installs dependencies automatically (3-5 minutes,
+needs internet). Following launches start in a few seconds.
+
+To stop: close BOTH new console windows (backend + frontend), or press
+Ctrl+C inside each.
+
+Ports used:
+  - Frontend (UI):     http://localhost:3000
+  - Backend (API):     http://localhost:8000   (docs at /docs)
+
+Folder layout:
+  IOI calculator/
+    Start IOI Calculator.bat  <- double-click to launch
+    app/
+      QUICK START.txt   <- this file
+      README.md
+      W4H LOGO.png
+      frontend/         <- Next.js UI
+      backend/          <- FastAPI server + IU agent
+      package.json
+      package-lock.json
+
+Requirements (install ONCE on this Windows PC):
+  - Node.js  (>= 20):    https://nodejs.org/
+  - Python   (>= 3.10):  https://www.python.org/downloads/
+      During install, tick "Add Python to PATH".
+  - Ollama (for the local LLM):
+      Download:  https://ollama.com/download
+      After install, open Command Prompt and run:
+          ollama pull llama3.2:3b
+      Ollama runs as a background service automatically on Windows.
+
+The launcher checks for Node, npm and Python and will tell you if any
+are missing. It does not check for Ollama; if the model is missing
+the backend will return an error when you click "Run Analysis".

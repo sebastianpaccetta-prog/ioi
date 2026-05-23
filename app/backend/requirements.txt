@@ -1,0 +1,22 @@
+#what yall need to download
+
+anthropic>=0.40.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-dotenv>=1.0.1
+pydantic>=2.8.0
+openpyxl>=3.1.5
+python-multipart>=0.0.9
+python-docx>=1.1.2
+
+
+#anthropic         Talks to Claude.
+#fastapi           Lets this become a backend server for a website.
+#uvicorn           Runs the backend server.
+#python-dotenv     Loads your .env file.
+#pydantic          Validates extracted metrics.
+#openpyxl          Writes Excel files.
+#python-multipart  Lets the API accept uploaded transcript files.python-docx>=1.1.2
+#python-docx>=1.1.2 for if transcript is in word doc
+requests>=2.32.0
+pypdf>=4.0.0

@@ -1,0 +1,361 @@
+{
+  "numeric": {
+    "B": [
+      {
+        "label": "1-10 people",
+        "min": 1,
+        "max": 10,
+        "min_inclusive": true,
+        "max_inclusive": true,
+        "score": 0.2
+      },
+      {
+        "label": "11-50 people",
+        "min": 11,
+        "max": 50,
+        "min_inclusive": true,
+        "max_inclusive": true,
+        "score": 0.4
+      },
+      {
+        "label": "51-200 people",
+        "min": 51,
+        "max": 200,
+        "min_inclusive": true,
+        "max_inclusive": true,
+        "score": 0.6
+      },
+      {
+        "label": "201-1000 people",
+        "min": 201,
+        "max": 1000,
+        "min_inclusive": true,
+        "max_inclusive": true,
+        "score": 0.8
+      },
+      {
+        "label": "1000+ people",
+        "min": 1000,
+        "max": null,
+        "min_inclusive": false,
+        "max_inclusive": true,
+        "score": 1.0
+      }
+    ],
+    "F": [
+      {
+        "label": "one-time",
+        "min": 1,
+        "max": 1,
+        "min_inclusive": true,
+        "max_inclusive": true,
+        "score": 0.2
+      },
+      {
+        "label": "2-3 times",
+        "min": 2,
+        "max": 3,
+        "min_inclusive": true,
+        "max_inclusive": true,
+        "score": 0.4
+      },
+      {
+        "label": "4-6 times",
+        "min": 4,
+        "max": 6,
+        "min_inclusive": true,
+        "max_inclusive": true,
+        "score": 0.6
+      },
+      {
+        "label": "7-12 times",
+        "min": 7,
+        "max": 12,
+        "min_inclusive": true,
+        "max_inclusive": true,
+        "score": 0.8
+      },
+      {
+        "label": "12+ times",
+        "min": 12,
+        "max": null,
+        "min_inclusive": false,
+        "max_inclusive": true,
+        "score": 1.0
+      }
+    ],
+    "T": [
+      {
+        "label": "<3 months",
+        "min": 0,
+        "max": 3,
+        "min_inclusive": true,
+        "max_inclusive": false,
+        "score": 1.2
+      },
+      {
+        "label": "3-6 months",
+        "min": 3,
+        "max": 6,
+        "min_inclusive": true,
+        "max_inclusive": true,
+        "score": 1.0
+      },
+      {
+        "label": "6-12 months",
+        "min": 6,
+        "max": 12,
+        "min_inclusive": false,
+        "max_inclusive": true,
+        "score": 0.8
+      },
+      {
+        "label": "1-2 years",
+        "min": 12,
+        "max": 24,
+        "min_inclusive": false,
+        "max_inclusive": true,
+        "score": 0.6
+      },
+      {
+        "label": "2-3 years",
+        "min": 24,
+        "max": 36,
+        "min_inclusive": false,
+        "max_inclusive": true,
+        "score": 0.4
+      },
+      {
+        "label": "3+ years",
+        "min": 36,
+        "max": null,
+        "min_inclusive": false,
+        "max_inclusive": true,
+        "score": 0.25
+      }
+    ],
+    "A": [
+      {
+        "label": "<5%",
+        "min": 0,
+        "max": 5,
+        "min_inclusive": true,
+        "max_inclusive": false,
+        "score": 0.05
+      },
+      {
+        "label": "5%-20%",
+        "min": 5,
+        "max": 20,
+        "min_inclusive": true,
+        "max_inclusive": true,
+        "score": 0.2
+      },
+      {
+        "label": ">20%-50%",
+        "min": 20,
+        "max": 50,
+        "min_inclusive": false,
+        "max_inclusive": true,
+        "score": 0.5
+      },
+      {
+        "label": ">50%-80%",
+        "min": 50,
+        "max": 80,
+        "min_inclusive": false,
+        "max_inclusive": true,
+        "score": 0.8
+      },
+      {
+        "label": ">80%-100%",
+        "min": 80,
+        "max": 100,
+        "min_inclusive": false,
+        "max_inclusive": true,
+        "score": 1.0
+      }
+    ],
+    "P": [
+      {
+        "label": "1-2 out of 10",
+        "min": 1,
+        "max": 2,
+        "min_inclusive": true,
+        "max_inclusive": true,
+        "score": 0.1
+      },
+      {
+        "label": "3-4 out of 10",
+        "min": 3,
+        "max": 4,
+        "min_inclusive": true,
+        "max_inclusive": true,
+        "score": 0.3
+      },
+      {
+        "label": "5-6 out of 10",
+        "min": 5,
+        "max": 6,
+        "min_inclusive": true,
+        "max_inclusive": true,
+        "score": 0.5
+      },
+      {
+        "label": "7-8 out of 10",
+        "min": 7,
+        "max": 8,
+        "min_inclusive": true,
+        "max_inclusive": true,
+        "score": 0.7
+      },
+      {
+        "label": "9-10 out of 10",
+        "min": 9,
+        "max": 10,
+        "min_inclusive": true,
+        "max_inclusive": true,
+        "score": 0.9
+      }
+    ]
+  },
+  "keyword": {
+    "S": [
+      {
+        "label": "S4 Scale",
+        "score": 1.0,
+        "keywords": [
+          "scale",
+          "scaling",
+          "systemic",
+          "expanded",
+          "multiple sites",
+          "multiple chapters"
+        ]
+      },
+      {
+        "label": "S3 Deploy",
+        "score": 0.75,
+        "keywords": [
+          "fully deployed",
+          "deployed",
+          "launched",
+          "running",
+          "finished",
+          "completed",
+          "in use",
+          "active",
+          "put on",
+          "held the event"
+        ]
+      },
+      {
+        "label": "S2 Prototype",
+        "score": 0.5,
+        "keywords": [
+          "prototype",
+          "pilot",
+          "testing",
+          "tested",
+          "early version",
+          "first version"
+        ]
+      },
+      {
+        "label": "S1 Design",
+        "score": 0.25,
+        "keywords": [
+          "design",
+          "planning",
+          "planned",
+          "sketching",
+          "proposal",
+          "not launched yet"
+        ]
+      },
+      {
+        "label": "S0 Idea",
+        "score": 0.1,
+        "keywords": [
+          "idea",
+          "concept",
+          "thinking about",
+          "not started"
+        ]
+      }
+    ],
+    "E": [
+      {
+        "label": "E4 Audited",
+        "score": 1.0,
+        "keywords": [
+          "audited",
+          "independent audit",
+          "independent evaluation",
+          "rigorous evaluation",
+          "randomized",
+          "rct"
+        ]
+      },
+      {
+        "label": "E3 Third-party",
+        "score": 0.75,
+        "keywords": [
+          "third-party",
+          "third party",
+          "external validation",
+          "partner confirmed",
+          "school confirmed",
+          "organization confirmed"
+        ]
+      },
+      {
+        "label": "E2 Documented",
+        "score": 0.5,
+        "keywords": [
+          "testimonial",
+          "testimonials",
+          "attendance",
+          "survey",
+          "surveys",
+          "tracking data",
+          "metrics",
+          "social media",
+          "posts",
+          "screenshots",
+          "records",
+          "documentation",
+          "feedback form"
+        ]
+      },
+      {
+        "label": "E1 Anecdotal",
+        "score": 0.25,
+        "keywords": [
+          "self-report",
+          "self report",
+          "people said",
+          "asked them",
+          "what they learned",
+          "feedback",
+          "anecdotal",
+          "not much",
+          "not tracking",
+          "no tracking",
+          "nothing formal",
+          "aren't really taking too much"
+        ]
+      },
+      {
+        "label": "E0 None",
+        "score": 0.0,
+        "keywords": [
+          "no evidence",
+          "no proof",
+          "no feedback",
+          "no data"
+        ]
+      }
+    ]
+  }
+}

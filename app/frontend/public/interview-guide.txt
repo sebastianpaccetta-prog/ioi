@@ -1,0 +1,155 @@
+WISDOM FOR HUMANITY
+Wisdom Council IOI Impact Interview Guide
+------------------------------------------------------------
+
+Use the questions below in order. Each question maps to one variable in the
+IOI formula. Allow the interviewee to answer fully before moving on.
+Probe for specifics — numbers, timelines, and concrete examples matter.
+
+------------------------------------------------------------
+
+1. ANCHOR CLAIM
+"Looking back since the Wisdom Council, what is the most significant project,
+tool, or initiative you have brought to life?"
+
+  Purpose: Identify the primary impact claim to score.
+  Probe:   "Can you describe it in one sentence?"
+
+------------------------------------------------------------
+
+2. BENEFICIARIES  [Variable: B]
+"Roughly how many people have directly experienced or benefited from
+this initiative?"
+
+  Purpose: Establish reach (unique direct beneficiaries).
+  Probe:   "Are these people who personally experienced it, or also indirect?"
+
+  Scoring:
+    1–10 people       → B = 0.20
+    11–50 people      → B = 0.40
+    51–200 people     → B = 0.60
+    201–1,000 people  → B = 0.80
+    1,000+ people     → B = 1.00
+
+------------------------------------------------------------
+
+3. DEPTH OF IMPACT  [Variable: D]
+"When someone experiences your project, how deeply does it affect their life?
+Are we talking about a brief moment of inspiration, or a profound, long-lasting
+transformation in their day-to-day reality?"
+
+  Purpose: Gauge depth / density of the change.
+  Note:    D is treated as a constant (1.00) in the current calculator unless
+           explicitly configured otherwise.
+
+------------------------------------------------------------
+
+4. FREQUENCY OF ENGAGEMENT  [Variable: F]
+"How often do people interact with your project? For example, is it a daily
+habit, a weekly touchpoint, or a one-time event?"
+
+  Purpose: Understand how many times each beneficiary is touched.
+
+  Scoring:
+    One-time          → F = 0.20
+    2–3 times         → F = 0.40
+    4–6 times         → F = 0.60
+    7–12 times        → F = 0.80
+    12+ times         → F = 1.00
+
+------------------------------------------------------------
+
+5. STAGE OF DEVELOPMENT  [Variable: S]
+"If you had to pinpoint where this project is right now, are you still in the
+design phase, testing an early prototype, or have you fully deployed and
+started to scale it?"
+
+  Purpose: Determine how far along implementation is.
+
+  Scoring:
+    S0 Idea       → S = 0.10   (concept / not started)
+    S1 Design     → S = 0.25   (planning / proposal)
+    S2 Prototype  → S = 0.50   (pilot / testing)
+    S3 Deploy     → S = 0.75   (launched / running)
+    S4 Scale      → S = 1.00   (expanding / multiple sites)
+
+------------------------------------------------------------
+
+6. TIME TO LAUNCH  [Variable: T]
+"How quickly did you move from the initial idea at the retreat to getting a
+tangible version up and running?"
+
+  Purpose: Reward speed of execution.
+
+  Scoring:
+    Under 3 months  → T = 1.20
+    3–6 months      → T = 1.00
+    6–12 months     → T = 0.80
+    1–2 years       → T = 0.60
+    2–3 years       → T = 0.40
+    3+ years        → T = 0.25
+
+------------------------------------------------------------
+
+7. EVIDENCE OF IMPACT  [Variable: E]
+"What kind of tangible feedback or tracking data are you collecting to
+demonstrate this impact?"
+
+  Purpose: Assess the strength of proof.
+
+  Scoring:
+    E0 None         → E = 0.00   (no data, no feedback)
+    E1 Anecdotal    → E = 0.25   (self-report, informal feedback)
+    E2 Documented   → E = 0.50   (surveys, testimonials, attendance records)
+    E3 Third-party  → E = 0.75   (external validation, partner confirmation)
+    E4 Audited      → E = 1.00   (independent audit, RCT, rigorous evaluation)
+
+------------------------------------------------------------
+
+8. ATTRIBUTION TO THE COUNCIL  [Variable: A]
+"Out of 100 percent, how much credit would you give the Wisdom Council for
+making this project a reality?"
+
+  Purpose: Measure causal contribution of the Council.
+
+  Scoring:
+    < 5%        → A = 0.05
+    5%–20%      → A = 0.20
+    21%–50%     → A = 0.50
+    51%–80%     → A = 0.80
+    81%–100%    → A = 1.00
+
+------------------------------------------------------------
+
+9. PROBABILITY OF FUTURE SUCCESS  [Variable: P]
+"On a scale from 1 to 10, how confident are you that this initiative will
+continue to scale and succeed over the next couple of years?"
+
+  Purpose: Weight the score by likelihood of sustained impact.
+
+  Scoring:
+    1–2 out of 10   → P = 0.10
+    3–4 out of 10   → P = 0.30
+    5–6 out of 10   → P = 0.50
+    7–8 out of 10   → P = 0.70
+    9–10 out of 10  → P = 0.90
+
+------------------------------------------------------------
+
+10. ALIGNMENT WITH LIFE MISSION
+"At the Wisdom Council, you shared your core life mission with the group.
+How does this new initiative serve as a vehicle to bring that specific
+mission into reality?"
+
+  Purpose: Qualitative context — used for narrative, not scoring.
+
+------------------------------------------------------------
+
+THE IOI FORMULA
+  IOI = B × F × D × S × T × E × A × P
+
+  Each variable is a multiplier between 0 and 1 (T can reach 1.20).
+  The result reflects both the scale and the credibility of the claim.
+
+------------------------------------------------------------
+© Wisdom for Humanity
